@@ -546,15 +546,18 @@ In particular, the project strengthened my ability to:
 
 The result is intended to demonstrate not just **Power BI dashboarding**, but an **end-to-end data analyst workflow** with traceable calculations and explainable business logic.
 
+
+
 ---
 
 ## 👤 Author
 
-**Muskan Roy**  
-Aspiring Data Analyst
+**R. Harshith Subramanyam**  
+Aspiring Data Analyst | Data Analytics & Business Intelligence
 
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/muskanroy/)
+This project was developed as part of my Data Analytics portfolio to demonstrate end-to-end data analysis, SQL, Excel, Power BI, and business intelligence skills.
 
 ---
 
 If you found this project useful, feel free to explore the dashboard and share feedback.
+
